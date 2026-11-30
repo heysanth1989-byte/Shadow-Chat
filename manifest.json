@@ -1,6 +1,7 @@
 {
   "name": "Shadow Chat",
   "short_name": "Shadow Chat",
+  "description": "A simple and secure chat application.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
