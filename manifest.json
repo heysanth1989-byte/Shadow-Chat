@@ -1,17 +1,13 @@
 {
-  "name": "Shadow Chat",
-  "short_name": "Shadow Chat",
-  "description": "A simple and secure chat application.",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
   "background_color": "#000000",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Shadow Chat",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Shadow Chat",
+  "start_url": "/",
   "theme_color": "#000000",
-  "icons": [
-    {
-      "src": "./icon.png",
-      "sizes": "1024x1024",
-      "type": "image/png"
-    }
-  ]
+  "id": "/shadow-chat/",
+  "description": "A simple and secure chat application."
 }
