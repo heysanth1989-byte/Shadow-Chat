@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "Shadow Chat",
   "orientation": "any",
-  "scope": "/",
+  "scope": "/shadow-chat/",
   "short_name": "Shadow Chat",
-  "start_url": "/",
+  "start_url": "/shadow-chat/",
   "theme_color": "#000000",
   "id": "/shadow-chat/",
   "description": "A simple and secure chat application."
